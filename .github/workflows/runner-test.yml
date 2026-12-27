@@ -1,0 +1,19 @@
+name: Self Hosted Runner Test
+
+on:
+  workflow_dispatch:
+
+jobs:
+  runner-test:
+    name: Test Gateway Runner
+    runs-on: [self-hosted, Linux, X64]
+
+    steps:
+      - name: Display runner hostname
+        run: hostname
+
+      - name: Display runner user
+        run: whoami
+
+      - name: Display operating system
+        run: cat /etc/os-release
